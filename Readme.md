@@ -1,6 +1,8 @@
 ## Planets - Three.js Scroll Showcase
 A small Three.js scene that displays four textured planets inside a star sphere. Scroll the mouse wheel to rotate the planets and cycle the title text.
 
+![Planets - Three.js Scroll Showcase](https://res.cloudinary.com/dcjobwnp5/image/upload/v1771085176/image_12_pb2gtm.png)
+
 ### What this project does
 - Renders four planets with texture maps and optional cloud layers.
 - Adds HDRI environment lighting for realistic reflections.
@@ -74,6 +76,13 @@ npm install
 ```bash
 npm run dev
 ```
+3. Build for production:
+
+```bash
+npm run build
+```
+
+![Planets - Three.js Scroll Showcase Demo](https://res.cloudinary.com/dcjobwnp5/image/upload/v1771085187/image_13_yip2sx.png)
 
 
 ### What you can learn from this project
